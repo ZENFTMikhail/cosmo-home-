@@ -1,4 +1,5 @@
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const downloadFormData = (data: any, filenamePrefix: string = 'form-data') => {
   try {
     const formData = {
