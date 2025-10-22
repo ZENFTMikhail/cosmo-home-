@@ -1,9 +1,5 @@
-
+import LegacyAppClient from '@/components/LegacyAppClient';
 
 export default function Home() {
-  return (
-    <div>
-      
-    </div>
-  );
+  return <LegacyAppClient />;
 }
